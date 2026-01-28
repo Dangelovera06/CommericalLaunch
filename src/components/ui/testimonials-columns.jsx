@@ -25,7 +25,7 @@ export const TestimonialsColumn = ({
             <React.Fragment key={index}>
               {testimonials.map(({ text, image, name, role }, i) => (
                 <div 
-                  className="p-8 rounded-3xl border border-white/10 bg-white/[0.02] backdrop-blur-sm shadow-lg shadow-[#00ff57]/5 max-w-xs w-full hover:border-[#00ff57]/30 transition-all duration-300" 
+                  className="p-8 rounded-3xl border border-white/10 bg-white/[0.02] backdrop-blur-sm shadow-lg shadow-purple-500/5 max-w-xs w-full hover:border-purple-500/30 transition-all duration-300" 
                   key={i}
                 >
                   <div className="text-white/70 text-sm leading-relaxed mb-5">
@@ -37,7 +37,7 @@ export const TestimonialsColumn = ({
                       height={40}
                       src={image}
                       alt={name}
-                      className="h-10 w-10 rounded-full object-cover ring-2 ring-[#00ff57]/20"
+                      className="h-10 w-10 rounded-full object-cover ring-2 ring-purple-500/20"
                     />
                     <div className="flex flex-col">
                       <div className="font-semibold tracking-tight leading-5 text-white">

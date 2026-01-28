@@ -12,7 +12,7 @@ function createBeam(width, height) {
         angle: angle,
         speed: 0.6 + Math.random() * 1.2,
         opacity: 0.12 + Math.random() * 0.16,
-        hue: 140 + Math.random() * 15, // Neon green hue range (140-155)
+        hue: 190 + Math.random() * 70,
         pulse: Math.random() * Math.PI * 2,
         pulseSpeed: 0.02 + Math.random() * 0.03,
     };
@@ -71,7 +71,7 @@ export function BeamsBackground({
                 (Math.random() - 0.5) * spacing * 0.5;
             beam.width = 100 + Math.random() * 100;
             beam.speed = 0.5 + Math.random() * 0.4;
-            beam.hue = 140 + (index * 15) / totalBeams; // Neon green hue range
+            beam.hue = 190 + (index * 70) / totalBeams;
             beam.opacity = 0.2 + Math.random() * 0.1;
             return beam;
         }
@@ -146,7 +146,7 @@ export function BeamsBackground({
     return (
         <div
             className={cn(
-                "relative min-h-screen w-full overflow-hidden bg-black",
+                "relative min-h-screen w-full overflow-hidden bg-neutral-950",
                 className
             )}
         >

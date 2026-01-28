@@ -11,17 +11,12 @@
   -moz-osx-font-smoothing: grayscale;
   font-feature-settings: 'cv11', 'ss01';
   
-  /* Commercial Launch Green Colors */
-  --color-1: 138 100% 50%;
-  --color-2: 138 100% 45%;
-  --color-3: 138 100% 50%;
-  --color-4: 138 100% 40%;
-  --color-5: 138 100% 50%;
-  
-  /* Brand Colors */
-  --brand-green: #00ff57;
-  --brand-green-dark: #00cc46;
-  --brand-green-darker: #009934;
+  /* Rainbow Button Colors */
+  --color-1: 0 100% 63%;
+  --color-2: 270 100% 63%;
+  --color-3: 210 100% 63%;
+  --color-4: 195 100% 63%;
+  --color-5: 90 100% 63%;
 }
 
 /* Modern Background with Gradient */
@@ -34,26 +29,26 @@ body::before {
   bottom: 0;
   z-index: -1;
   background: 
-    radial-gradient(ellipse 80% 50% at 50% -20%, rgba(0, 255, 87, 0.15), transparent),
-    radial-gradient(ellipse 60% 50% at 0% 50%, rgba(0, 204, 70, 0.08), transparent),
-    radial-gradient(ellipse 60% 50% at 100% 50%, rgba(0, 153, 52, 0.08), transparent);
+    radial-gradient(ellipse 80% 50% at 50% -20%, rgba(120, 119, 198, 0.15), transparent),
+    radial-gradient(ellipse 60% 50% at 0% 50%, rgba(139, 92, 246, 0.08), transparent),
+    radial-gradient(ellipse 60% 50% at 100% 50%, rgba(59, 130, 246, 0.08), transparent);
 }
 
 body {
   margin: 0;
   min-height: 100vh;
-  background: linear-gradient(180deg, #0a0a0a 0%, #050505 100%);
+  background: linear-gradient(180deg, #ffffff 0%, #fafafa 100%);
 }
 
 .dark body {
-  background: linear-gradient(180deg, #0a0a0a 0%, #050505 100%);
+  background: linear-gradient(180deg, #0a0a0a 0%, #111111 100%);
 }
 
 .dark body::before {
   background: 
-    radial-gradient(ellipse 80% 50% at 50% -20%, rgba(0, 255, 87, 0.1), transparent),
-    radial-gradient(ellipse 60% 50% at 0% 50%, rgba(0, 204, 70, 0.05), transparent),
-    radial-gradient(ellipse 60% 50% at 100% 50%, rgba(0, 153, 52, 0.05), transparent);
+    radial-gradient(ellipse 80% 50% at 50% -20%, rgba(120, 119, 198, 0.1), transparent),
+    radial-gradient(ellipse 60% 50% at 0% 50%, rgba(139, 92, 246, 0.05), transparent),
+    radial-gradient(ellipse 60% 50% at 100% 50%, rgba(59, 130, 246, 0.05), transparent);
 }
 
 /* Typography */
