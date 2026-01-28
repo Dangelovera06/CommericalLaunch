@@ -1,61 +1,62 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { TestimonialsColumn } from "@/components/ui/testimonials-columns";
+import { Star } from "lucide-react";
 
 const testimonials = [
   {
-    text: "P1 Creative took us from inconsistent leads to 45 qualified appointments per month. Their AI caller system alone saves us 20 hours a week. Game-changer.",
-    image: "https://randomuser.me/api/portraits/women/44.jpg",
-    name: "Sarah Chen",
-    role: "Med Spa Owner",
-  },
-  {
-    text: "Within 60 days, P1 filled our calendar with pre-qualified leads. The cinematic videos they produce stop people mid-scroll. Best ROI we've ever seen on marketing.",
+    text: "I had zero CRE experience and didn't know where to start. This course gave me the exact roadmap I needed. Landed my first CRE analyst role within 60 days!",
     image: "https://randomuser.me/api/portraits/men/32.jpg",
     name: "Marcus Johnson",
-    role: "Commercial Real Estate",
+    role: "Now CRE Analyst at CBRE",
   },
   {
-    text: "We were spending $15K/month on ads with zero results. P1 Creative rebuilt our entire system and now we're booking 30+ qualified calls monthly. Worth every penny.",
-    image: "https://randomuser.me/api/portraits/women/65.jpg",
-    name: "Elena Rodriguez",
-    role: "Luxury Home Builder",
+    text: "The career path quiz helped me realize brokerage was my calling. The cold outreach templates got me interviews at 3 top firms. Game changer.",
+    image: "https://randomuser.me/api/portraits/women/44.jpg",
+    name: "Sarah Chen",
+    role: "Commercial Broker Trainee",
   },
   {
-    text: "The AI caller handles our inbound leads 24/7. No more missed calls, no more manual follow-ups. P1 Creative gave us back our time while doubling our bookings.",
+    text: "Finally understand what NOI, Cap Rate, and LOI mean. The deal mechanics module alone was worth it. Now I can actually follow conversations with investors.",
     image: "https://randomuser.me/api/portraits/men/52.jpg",
     name: "Michael Thompson",
-    role: "HVAC Company Owner",
+    role: "Aspiring CRE Investor",
   },
   {
-    text: "P1 Creative's videos are cinematic and their ads actually convert. We went from 5 leads per month to 40+ qualified appointments. Our business has completely transformed.",
-    image: "https://randomuser.me/api/portraits/women/68.jpg",
-    name: "Lisa Martinez",
-    role: "Plastic Surgeon",
+    text: "Went from residential agent to commercial in 3 months. The 6 property types breakdown helped me find my niche in industrial. Best decision I made.",
+    image: "https://randomuser.me/api/portraits/women/65.jpg",
+    name: "Elena Rodriguez",
+    role: "Industrial Property Specialist",
   },
   {
-    text: "Their concierge support is unmatched. Weekly KPI reports, biweekly strategy calls, and Slack access whenever we need help. They're truly invested in our success.",
+    text: "The LinkedIn strategy and resume templates were exactly what I needed. Got callbacks from Marcus & Millichap and Cushman & Wakefield within 2 weeks.",
     image: "https://randomuser.me/api/portraits/men/46.jpg",
     name: "David Kim",
-    role: "Law Firm Partner",
+    role: "CRE Job Seeker",
   },
   {
-    text: "P1 Creative built our landing page, launched our ads, and automated our entire follow-up process. We're now closing $200K+ per month from qualified leads they generate.",
-    image: "https://randomuser.me/api/portraits/women/72.jpg",
-    name: "Amanda Foster",
-    role: "Roofing Company CEO",
+    text: "I was intimidated by commercial real estate. This course broke everything down so simply. Now I'm confidently analyzing deals on LoopNet and Crexi.",
+    image: "https://randomuser.me/api/portraits/women/68.jpg",
+    name: "Lisa Martinez",
+    role: "Real Estate Enthusiast",
   },
   {
-    text: "We tried three agencies before P1 Creative. None of them delivered. P1 gave us a complete system that actually works—content, ads, booking automation, everything.",
+    text: "The 30-day action plan kept me accountable. Day 1 to landing my first CRE internship in exactly 28 days. The system works if you follow it.",
     image: "https://randomuser.me/api/portraits/men/58.jpg",
     name: "Jason Park",
-    role: "Dental Practice Owner",
+    role: "CRE Intern",
   },
   {
-    text: "The custom SOPs they created for our front desk team eliminated all the confusion. Now every lead is handled perfectly and our close rate is 3x what it was.",
+    text: "Coming from finance, I knew numbers but not CRE. This filled all the gaps. The CRE glossary alone saved me from embarrassing myself in meetings.",
+    image: "https://randomuser.me/api/portraits/women/72.jpg",
+    name: "Amanda Foster",
+    role: "Finance → CRE Career Changer",
+  },
+  {
+    text: "Module 4 on breaking in without experience was exactly what I needed. Used the cold email templates and got responses from 5 different brokerages.",
     image: "https://randomuser.me/api/portraits/women/79.jpg",
     name: "Jennifer Blake",
-    role: "Financial Advisor",
+    role: "College Senior",
   },
 ];
 
@@ -65,9 +66,9 @@ const thirdColumn = testimonials.slice(6, 9);
 
 export default function Testimonials() {
   return (
-    <section className="bg-[#030303] py-20 relative overflow-hidden">
+    <section className="bg-black py-20 relative overflow-hidden">
       {/* Background gradient */}
-      <div className="absolute inset-0 bg-gradient-to-br from-[#006eff]/[0.03] via-transparent to-[#0050cc]/[0.03]" />
+      <div className="absolute inset-0 bg-gradient-to-br from-[#00ff57]/[0.03] via-transparent to-[#009934]/[0.03]" />
 
       <div className="container z-10 mx-auto px-4 relative">
         <motion.div
@@ -78,24 +79,28 @@ export default function Testimonials() {
           className="flex flex-col items-center justify-center max-w-[640px] mx-auto"
         >
           <div className="flex justify-center mb-6">
-            <div className="inline-flex items-center gap-2 border border-white/10 bg-white/[0.02] py-2 px-4 rounded-full backdrop-blur-sm">
-              <div className="w-2 h-2 rounded-full bg-[#006eff]"></div>
-              <span className="text-sm text-white/60 tracking-wide">Success Stories</span>
+            <div className="inline-flex items-center gap-2 border border-[#00ff57]/30 bg-[#00ff57]/10 py-2 px-4 rounded-full backdrop-blur-sm">
+              <div className="flex gap-0.5">
+                {[...Array(5)].map((_, i) => (
+                  <Star key={i} className="w-4 h-4 text-[#00ff57] fill-[#00ff57]" />
+                ))}
+              </div>
+              <span className="text-sm text-[#00ff57] tracking-wide">Student Success Stories</span>
             </div>
           </div>
 
           <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight text-center mb-6">
             <span className="bg-clip-text text-transparent bg-gradient-to-b from-white to-white/80">
-              Real Businesses.
+              Real Investors.
             </span>
             <br />
-            <span className="bg-clip-text text-transparent bg-gradient-to-r from-[#006eff] via-white/90 to-[#0080ff]">
+            <span className="bg-clip-text text-transparent bg-gradient-to-r from-[#00ff57] via-[#00ff57] to-[#00ff57]">
               Real Results.
             </span>
           </h2>
           
           <p className="text-center text-base md:text-lg text-white/50 leading-relaxed">
-            See what business owners are saying about their transformation
+            See what students are saying about breaking into commercial real estate
           </p>
         </motion.div>
 
